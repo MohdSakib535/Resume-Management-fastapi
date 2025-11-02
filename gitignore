@@ -6,3 +6,8 @@ __pycache__/
 # Ignore virtual environment
 venv/
 .env
+
+# Ignore Alembic migrations (keep config files)
+migrations/
+!migrations/README
+!alembic.ini

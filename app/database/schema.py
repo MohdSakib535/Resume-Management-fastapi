@@ -149,6 +149,7 @@ class ResumeEducation(ResumeInDB):
     educations:List[EducationBase]
 
 class ResumeDetail(ResumeInDB):
+    id: int
     user:resumeUser
     educations: List[Education]
     experiences: List[WorkExperience]

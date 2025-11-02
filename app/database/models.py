@@ -87,3 +87,13 @@ class Skill(Base):
 
 
 
+class SearchLog(Base):
+    """Log of Elasticsearch search queries (isolated functionality)"""
+    __tablename__ = "search_logs"
+
+    id = Column(Integer, primary_key=True, index=True)
+    query = Column(String(255), nullable=False)
+    results_count = Column(Integer, nullable=False, default=0)
+    took_ms = Column(Integer, nullable=False, default=0)
+    created_at = Column(DateTime(timezone=True), server_default=func.now())
+

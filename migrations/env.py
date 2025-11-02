@@ -12,6 +12,8 @@ load_dotenv()
 
 
 DATABASE_URL = os.getenv("DATABASE_URL","postgresql://fastapi_user:fastapi_password@postgres_db:5432/fastapi_db")
+print("Alembic Database URL:----------------", DATABASE_URL)
+
 
 from app.database.session import Base
 from app.database.models import User
